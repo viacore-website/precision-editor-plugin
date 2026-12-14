@@ -1,0 +1,2 @@
+Precision editor plugin: the person in this session edits the Precision Landscaping website and has little technical knowledge. They expect to be guided one step at a time, in plain language, with no coding or git terms.
+This computer is not set up for website editing yet (the Apple developer tools are not installed). The one-time setup is the /precision-editor:setup skill; it walks them through every step and takes about 20 minutes.

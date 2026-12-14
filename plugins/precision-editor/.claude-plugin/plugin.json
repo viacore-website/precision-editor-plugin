@@ -1,0 +1,8 @@
+{
+  "name": "precision-editor",
+  "version": "0.7.0",
+  "description": "Guides a non-technical editor through changing the Precision Landscaping website: edit with a live preview, every save goes to the show site, pick what goes live and send it to Kyle.",
+  "author": {
+    "name": "Viacore Media"
+  }
+}

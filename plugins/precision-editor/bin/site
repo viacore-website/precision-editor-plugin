@@ -1,0 +1,14 @@
+#!/bin/sh
+# The `site` command (scripts/site.py): every editing step done the same safe way each time.
+# The plugin's bin/ folder is on the PATH of Claude's shell while the plugin is on.
+dir=$(cd "$(dirname "$0")/.." && pwd)
+if [ "$(uname)" = "Darwin" ] && ! xcode-select -p >/dev/null 2>&1; then
+  echo "This Mac is not set up for website editing yet (Apple's developer tools are missing). Run the setup step first."
+  exit 2
+fi
+. "$dir/scripts/find_python.sh"
+if [ -n "$PY" ]; then
+  exec "$PY" $PYFLAG "$dir/scripts/site.py" "$@"
+fi
+echo "Python 3 was not found. Run the setup step first."
+exit 2

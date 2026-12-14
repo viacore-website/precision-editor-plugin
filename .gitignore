@@ -1,0 +1,10 @@
+# video outputs (large, rebuildable) and local tooling
+videos/**/*.mp4
+videos/**/*.mp3
+videos/**/frames/
+videos/**/shots/
+videos/**/_work_*/
+videos/.venv/
+__pycache__/
+*.pyc
+.DS_Store

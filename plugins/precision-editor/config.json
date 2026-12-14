@@ -1,0 +1,38 @@
+{
+  "repo": "viacore-website/precision-landscaping-new",
+  "cloneUrl": "https://github.com/viacore-website/precision-landscaping-new.git",
+  "folder": "precision-website",
+  "pluginFolder": "precision-editor-plugin",
+  "sharedBranch": "showdomain",
+  "goLivePrefix": "golive/",
+  "requestPrefix": "request/",
+  "showSite": "https://show.viacoremedia.com/precision-new",
+  "showStatus": "https://show.viacoremedia.com/precision-new/_editor-status.json",
+  "liveSite": "https://precisionlandscaping.ca",
+  "approver": "Kyle",
+  "approverLogin": "PeterKyle",
+  "pluginRepoUrl": "https://github.com/viacore-website/precision-editor-plugin.git",
+  "inviteUrl": "https://github.com/viacore-website/precision-landscaping-new/invitations",
+  "pluginInviteUrl": "https://github.com/viacore-website/precision-editor-plugin/invitations",
+  "toolsFolder": ".precision-editor",
+  "previewPort": 8770,
+  "php": {
+    "macos-arm64": {
+      "url": "https://dl.static-php.dev/static-php-cli/common/php-8.3.32-cli-macos-aarch64.tar.gz",
+      "sha256": ""
+    },
+    "macos-x86_64": {
+      "url": "https://dl.static-php.dev/static-php-cli/common/php-8.3.32-cli-macos-x86_64.tar.gz",
+      "sha256": ""
+    },
+    "path": "",
+    "windows-x64": {
+      "url": "https://downloads.php.net/~windows/releases/archives/php-8.3.37-Win32-vs16-x64.zip",
+      "sha256": "07984bdcfd4391888954c2e73b1cf2c0d403cfa5fd8cb32ad60ddcd854c6b7de"
+    }
+  },
+  "gcm": {
+    "macos-arm64": "https://github.com/git-ecosystem/git-credential-manager/releases/download/v3.0.2/gcm-osx-arm64-3.0.2.pkg",
+    "macos-x86_64": "https://github.com/git-ecosystem/git-credential-manager/releases/download/v3.0.2/gcm-osx-x64-3.0.2.pkg"
+  }
+}
